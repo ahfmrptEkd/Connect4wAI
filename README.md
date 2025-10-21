@@ -1,204 +1,184 @@
 # 🎮 Unity Connect Four with AI
-**C++에서 C# 포팅 - AI 게임 알고리즘 시각화**
+> C++ AI 알고리즘을 C#과 Unity 3D 게임으로 완벽하게 포팅하여 **신속한 기술 학습 능력**과 **시스템 통합 역량**을 증명하는 포트폴리오 프로젝트
 
 [![Unity](https://img.shields.io/badge/Unity-2022.3%20LTS-black?logo=unity)](https://unity.com/)
 [![C#](https://img.shields.io/badge/C%23-11.0-blue?logo=csharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> 🎯 **포트폴리오 프로젝트**: C++ 게임 알고리즘을 완전한 3D Unity 게임으로 포팅하여 빠른 C# 학습 능력과 Unity 통합 스킬을 증명하는 프로젝트입니다.
 
 ![Unity Connect Four Game Preview](src/imgs/preview.png)
 
-## 📖 프로젝트 개요
+---
 
-이 프로젝트는 기존의 [C++ Game AI Search Algorithms](https://github.com/ahfmrptEkd/game_ai_search_algorithms)를 완전한 Unity 3D 게임으로 포팅하여 **신속한 기술 적응 및 학습 능력**을 보여주기 위한 프로젝트였습니다.
+<br>
 
-**개발 배경:**
-- **출발점**: C++ 콘솔 기반 AI 알고리즘
-- **목표**: 완전한 UI/UX를 갖춘 Unity 3D 인터랙티브 게임
-- **개발 기간**: 학습 민첩성을 증명하기 위한 신속한 MVP 개발
-- **목적**: C# 숙련도와 Unity 통합 역량 증명
 
-## ✨ 주요 성과
+## 🎯 프로젝트 개요
 
-### 🚀 **빠른 기술 전환**
-- 복잡한 C++ 알고리즘(Random, Alpha-Beta, MCTS)을 C#로 성공적 포팅
-- Unity 프레임워크 학습 및 3D 시각화 통합 구현
-- 처음부터 완전한 게임 아키텍처 설계 및 구현
+* **S (Situation - 상황)**: [Game AI Search Algorithms](https://github.com/ahfmrptEkd/game_ai_search_algorithms)라는 C++ 콘솔 기반의 AI 알고리즘 프로젝트를 보유했습니다. 이 프로젝트는 알고리즘의 우수성에도 불구하고, 시각적 요소나 사용자 상호작용, 시스템 통합(UI, 물리, 오디오) 역량을 보여주기에는 한계가 명확했습니다.
 
-### 🎮 **완성된 게임 구현**
-- **3단계 AI 난이도**: Easy → Normal → Hard 점진적 증가
-- **3D 시각화**: 물리 기반 디스크 낙하 및 부드러운 애니메이션
-- **완전한 UI/UX**: 턴 표시기, 게임 오버 화면, 일시정지 기능
-- **오디오 통합**: 향상된 플레이어 경험을 위한 사운드 이펙트
+* **T (Task - 과제)**: C++ 기술 스택에서 C#과 Unity라는 완전히 새로운 상용 게임 엔진으로 신속하게 전환하는 능력을 증명하는 것이 목표였습니다. 구체적으로, C++ AI 로직을 C#으로 포팅하고, 이를 중심으로 3D 그래픽, UI, 물리 엔진을 갖춘 완전한 게임을 개발해야 했습니다.
 
-### 🏗️ **소프트웨어 아키텍처 우수성**
-- **명확한 분리**: Unity와 독립적인 핵심 게임 로직
-- **디자인 패턴**: Factory, Singleton, Strategy 패턴 활용
-- **모듈러 구조**: 확장 및 유지보수가 용이한 설계
-- **Unity 모범 사례**: 적절한 컴포넌트 아키텍처 준수
+* **A (Action - 실행)**:
+  1. **AI 로직 포팅**: 3가지 핵심 AI 알고리즘(Random, Alpha-Beta, MCTS)을 C#으로 성공적으로 포팅했습니다.
+  2. **클린 아키텍처 설계**: AI 및 게임 로직(`Core`)을 Unity 엔진의 `MonoBehaviour`(`Unity`)와 명확히 분리하여, 테스트와 유지보수가 용이한 구조를 설계했습니다.
+  3. **3D 시각화 및 물리**: `BoardManager`를 구현하여 게임 상태를 3D 프리팹으로 시각화하고, `Rigidbody`와 `Coroutine`을 사용해 부드럽고 현실적인 디스크 낙하 애니메이션을 구현했습니다.
+  4. **UI/UX 완성**: `GameManager`를 중심으로 난이도 선택 드롭다운, 턴 표시기, 게임 오버 패널, 일시정지 메뉴 등 완전한 게임 플레이 루프를 구축했습니다.
 
-## 🎯 게임 기능
+* **R (Result - 결과)**:
+  1. **기술 증명**: C++에서 C#/Unity 생태계로의 **신속한 기술 적응력**과 **빠른 학습 곡선**을 성공적으로 입증했습니다.
+  2. **완성도**: 단순한 기술 데모가 아닌, 3단계 AI 난이도, 오디오, UI/UX를 갖춘 **배포 가능한 수준의 3D 게임**을 완성했습니다.
+  3. **아키텍처**: 확장 가능하고 유지보수성이 높은 소프트웨어 아키텍처(로직과 뷰의 분리)를 새로운 프레임워크에서 성공적으로 적용했습니다.
 
-### 핵심 게임플레이
-- **플레이어 vs AI**: 지능적인 상대와의 인터랙티브 Connect Four
-- **3단계 난이도**: 
-  - 🟢 **Easy**: 랜덤 알고리즘
-  - 🟡 **Normal**: Alpha-Beta 가지치기
-  - 🔴 **Hard**: 몬테카를로 트리 탐색 (MCTS)
-- **실시간 피드백**: 시각적 턴 표시기와 게임 상태 표시
+---
+<br>
 
-### 기술적 특징
-- **3D 보드 시각화**: 적절한 간격의 동적 보드 생성
-- **물리 통합**: 중력을 적용한 현실적인 디스크 낙하
-- **부드러운 애니메이션**: 완성도를 위한 Ease-out 애니메이션 곡선
-- **오디오 시스템**: 게임 액션에 대한 사운드 이펙트
-- **UI/UX 완성도**: 게임 오버 처리, 일시정지 메뉴, 난이도 선택
+## 🎯 목표 및 과제
 
-### 사용자 경험
-- **직관적 조작**: 클릭하여 플레이하는 인터페이스
-- **시각적 피드백**: 플레이어 턴 색상 구분 (빨강/노랑)
-- **게임 관리**: ESC 일시정지, 다시하기, 종료 옵션
-- **반응형 디자인**: 모든 상호작용에 대한 즉각적 피드백
+이 프로젝트의 핵심 목표는 C++ 기술 스택을 C#과 Unity라는 완전히 새로운 환경으로 이전하는 과정 그 자체였습니다.
 
-## 🏗️ 아키텍처 개요
+* **핵심 목표**: C++ 알고리즘을 C#으로 포팅하며 **신속한 언어 학습 및 프레임워크 적응 능력**을 증명
+* **세부 과제**:
+  1. **AI 알고리즘 포팅**: 3가지 AI 알고리즘(Random, Alpha-Beta, MCTS)을 C#으로 완벽히 재구현
+  2. **3D 시각화**: Unity 엔진을 활용하여 게임 보드와 디스크를 3D로 시각화하고, Rigidbody를 사용한 물리 기반 디스크 낙하 구현
+  3. **UI/UX 구축**: 난이도 선택 드롭다운, 턴 표시기, 게임 오버 패널, 일시정지 기능 등 완전한 게임 경험 제공
+  4. **클린 아키텍처 설계**: AI 및 게임 로직(Core)을 Unity의 MonoBehaviour(Unity)와 분리하여 테스트와 유지보수가 용이한 구조 설계
+
+---
+<br>
+
+## 🛠️ 기술적 구현 (Action)
+
+### 1. 아키텍처: 로직과 뷰의 분리
+
+프로젝트의 가장 큰 특징은 **핵심 로직과 Unity 엔진의 명확한 분리**입니다.
+
+* **`Core` (순수 C#)**:
+  * `GameState`, `ConnectFourState` 등 Unity에 전혀 의존하지 않는 순수 C# 클래스로 게임의 상태와 규칙을 정의했습니다.
+  * C++에서 포팅된 AI 알고리즘 역시 이 순수 C# 로직 위에서만 동작합니다.
+
+* **`Algorithms` (AI 로직)**:
+  * `IAlgorithm` 인터페이스를 정의하고, `AlgorithmFactory`를 통해 'Easy'(Random), 'Normal'(Alpha-Beta), 'Hard'(MCTS) 알고리즘을 생성하는 **전략(Strategy) 패턴**과 **팩토리(Factory) 패턴**을 적용했습니다.
+
+* **`Unity` (Unity 종속)**:
+  * `GameManager`: 게임의 전체 흐름을 관리하며, `Core`의 `ConnectFourState`를 참조하여 게임 상태를 UI에 반영합니다.
+  * `BoardManager`: `Core`의 보드 상태(`int[,]`)를 받아 3D 프리팹을 생성하고, 클릭 이벤트를 처리하며, Coroutine을 사용한 부드러운 디스크 낙하 애니메이션을 구현했습니다.
+  * `AudioManager`: **싱글톤(Singleton) 패턴**을 사용하여 게임 내 모든 사운드 이펙트를 관리합니다.
+<br>
+
+### 2. 핵심 기능: AI 알고리즘 포팅
+
+* **Easy (RandomAlgorithm)**: 유효한 수 중 이기거나 지는 수를 간단히 확인하고, 그 외에는 중앙에 가중치를 둔 랜덤 선택을 합니다.
+* **Normal (NormalAlgorithm)**: 재귀적 Minimax 탐색과 Alpha-Beta 가지치기를 C#으로 구현하여 전략적인 수를 계산합니다.
+* **Hard (HardAlgorithm)**: 가장 복잡한 알고리즘으로, UCB1을 사용한 노드 선택, 랜덤 플레이아웃(시뮬레이션), 역전파 등 MCTS의 4단계를 C#으로 완벽하게 포팅하여 가장 강력한 AI를 구현했습니다.
+<br>
+
+### 3. Unity 3D 통합
+
+* **물리 기반 낙하**: 플레이어나 AI가 수를 둘 때, `BoardManager`는 디스크 프리팹을 생성하고 Rigidbody를 잠시 활성화하여 중력의 영향을 받게 합니다.
+* **부드러운 애니메이션**: 디스크가 목표 위치에 도달하면 Rigidbody를 비활성화하고, `Vector3.Lerp`와 Ease-out 곡선을 사용한 Coroutine을 실행하여 부드럽게 자리에 안착하는 시각적 완성도를 더했습니다.
+
+---
+<br>
+
+## 📊 결과 및 성과 (Result)
+
+### 1. 주요 성과: 빠른 학습 및 적용
+
+* **C++ → C# 포팅 완료**: 3가지 핵심 AI 알고리즘(MCTS, Alpha-Beta, Random)을 C#으로 성공적으로 포팅
+* **Unity 프레임워크 습득**: 3D 객체 제어, 물리(Rigidbody), UI(TextMeshPro), 오디오 등 Unity 핵심 기능을 학습하고 통합
+* **완전한 게임 개발**: 1,000+ 라인의 C# 코드로 UI/UX, 오디오, 3D 시각화가 포함된 완전한 3D 게임을 구현
+
+### 2. 게임 기능
+
+* **3단계 AI 난이도**: Easy(Random), Normal(Alpha-Beta), Hard(MCTS) 제공
+* **3D 시각화**: 물리 기반의 현실적인 디스크 낙하 애니메이션
+* **완전한 UI/UX**: 턴 표시기, 게임 오버 화면, 일시정지(ESC) 및 재시작/종료 기능
+* **오디오 통합**: 디스크 낙하 사운드 이펙트 적용
+
+---
+<br>
+
+## 📁 프로젝트 구조
+
+프로젝트는 핵심 로직(`Core`, `Algorithms`)과 Unity 종속 코드(`Unity`)로 명확히 분리되어 있습니다.
 
 ```
 UnityAlgorithms/
-├── Assets/Scripts/
-│   ├── Core/                 # 순수 C# 게임 로직 (Unity 독립적)
-│   │   ├── GameState.cs      # 게임 상태 추상 기본 클래스
-│   │   ├── ConnectFourState.cs # Connect Four 전용 게임 로직
-│   │   └── GameConstants.cs   # 게임 설정 상수
-│   │
-│   ├── Algorithms/           # AI 알고리즘 구현체들
-│   │   ├── Core/            # 알고리즘 인터페이스 및 팩토리
-│   │   ├── RandomAlgorithm.cs    # Easy 난이도
-│   │   ├── NormalAlgorithm.cs    # Alpha-Beta 가지치기
-│   │   └── HardAlgorithm.cs      # MCTS 구현
-│   │
-│   └── Unity/               # Unity 전용 컴포넌트들
-│       ├── GameManager.cs    # 게임 상태 관리 및 UI 조정
-│       ├── BoardManager.cs   # 3D 보드 시각화 및 상호작용
-│       ├── AudioManager.cs   # 싱글톤 오디오 시스템
-│       └── DropdownConnector.cs # UI 컴포넌트 커넥터
+└── Assets/Scripts/
+    ├── Core/                 # (순수 C#) Unity에 독립적인 핵심 게임 로직
+    │   ├── GameState.cs      # 게임 상태 추상 클래스
+    │   ├── ConnectFourState.cs # Connect Four 게임 규칙 및 상태
+    │   ├── GameConstants.cs  # 게임 상수 (보드 크기 등)
+    │   └── Coord.cs          # 좌표 구조체
+    │
+    ├── Algorithms/           # (순수 C#) AI 알고리즘 구현
+    │   ├── Core/             # 알고리즘 인터페이스 및 팩토리
+    │   │   ├── IAlgorithm.cs     # AI 알고리즘 전략 패턴 인터페이스
+    │   │   ├── AlgorithmFactory.cs # AI 객체 생성 팩토리
+    │   │   └── AlgorithmParams.cs  # AI 파라미터
+    │   ├── RandomAlgorithm.cs    # Easy 난이도
+    │   ├── NormalAlgorithm.cs    # Normal 난이도 (Alpha-Beta)
+    │   └── HardAlgorithm.cs      # Hard 난이도 (MCTS)
+    │
+    └── Unity/                # (Unity 종속) 3D 시각화 및 상호작용
+        ├── GameManager.cs    # 게임 흐름, 턴 관리, UI 제어
+        ├── BoardManager.cs   # 3D 보드 생성, 디스크 배치, 물리/애니메이션
+        ├── AudioManager.cs   # 사운드 재생 (싱글톤)
+        └── DropdownConnector.cs # UI 드롭다운 연결 헬퍼
 ```
 
-## 🤖 AI 알고리즘 상세
+---
+<br>
 
-### Easy (랜덤 알고리즘)
-- **전략**: 유효한 수 중 랜덤 선택
-- **사용 목적**: 초보자 친화적, 빠른 응답
-- **구현**: 단순한 난수 생성
-
-### Normal (Alpha-Beta 가지치기)
-- **전략**: Alpha-Beta 최적화가 적용된 미니맥스
-- **사용 목적**: 전략적 깊이가 있는 중급 도전
-- **구현**: 효율성을 위한 가지치기가 적용된 트리 탐색
-
-### Hard (몬테카를로 트리 탐색)
-- **전략**: 시뮬레이션 기반 통계 분석
-- **사용 목적**: 인간과 같은 직관을 가진 고급 AI
-- **구현**: 랜덤 롤아웃을 통한 UCB1 선택
-
-## 🚀 시작하기
+## 🚀 시작하기 (Getting Started)
 
 ### 필수 조건
-- Unity 2022.3 LTS 이상
-- Unity 에디터 기본 지식
 
-### 설치 방법
+- Unity 2022.3 LTS 이상
+
+### 설치 및 실행
+
 1. **저장소 클론**
+
    ```bash
-   git clone https://github.com/ahfmrptEkd/unity.git
-   cd unity
+   git clone https://github.com/ahfmrptEkd/connect4wai.git
+   cd connect4wai
    ```
 
 2. **Unity에서 열기**
-   - Unity Hub 실행
-   - "열기" 클릭 → 프로젝트 폴더 선택
-   - Unity가 모든 에셋을 자동으로 가져옴
+   * Unity Hub 실행
+   * "Open" 클릭 → `UnityAlgorithms` 폴더 선택
+   * Unity가 모든 에셋을 자동으로 가져옵니다.
 
-3. **게임 오브젝트 설정**
-   - 보드 셀과 게임 디스크용 프리팹 생성
-   - Inspector에서 GameManager 구성
-   - 사운드 이펙트와 AudioManager 연결
-   - 게임 오버 및 일시정지 메뉴용 UI 패널 설정
+3. **플레이**
+   * `Assets/Scenes/MainScene` (또는 메인 씬)을 엽니다.
+   * Unity 에디터에서 Play 버튼을 누릅니다.
 
-4. **플레이**
-   - Unity 에디터에서 Play 버튼 누르기
-   - 컬럼을 클릭하여 디스크 떨어뜨리기
-   - 드롭다운으로 AI 난이도 변경
-   - ESC로 일시정지, Play Again으로 재시작
+---
+<br>
 
 ## 🎮 게임 방법
 
-1. **게임 시작**: Unity에서 Play를 누르거나 빌드된 실행 파일 실행
-2. **난이도 선택**: 드롭다운에서 Easy, Normal, Hard 중 선택
-3. **수 두기**: 컬럼을 클릭하여 빨간 디스크 떨어뜨리기
-4. **AI 응답**: AI가 자동으로 노란 디스크로 수를 둠
-5. **승리 조건**: 가로, 세로, 대각선으로 4개 디스크 연결
-6. **게임 조작**:
-   - **ESC**: 게임 일시정지/재개
-   - **Play Again**: 새 게임 시작
-   - **Quit**: 애플리케이션 종료
+1. **난이도 선택**: 게임이 시작되면 우측 하단의 드롭다운에서 `Easy`, `Normal`, `Hard` 중 AI 난이도를 선택합니다.
+2. **수 두기**: 플레이하고 싶은 보드의 컬럼을 마우스로 클릭하여 빨간색 디스크를 떨어뜨립니다.
+3. **AI 응답**: 1.5초 후 AI가 노란색 디스크를 둡니다.
+4. **승리 조건**: 가로, 세로, 또는 대각선으로 자신의 디스크 4개를 먼저 연결하면 승리합니다.
+5. **게임 조작**:
+   * **ESC**: 게임 일시정지/재개
+   * **Play Again**: (게임 오버 시) 새 게임 시작
+   * **Quit**: 애플리케이션 종료
 
-## 📊 개발 지표
+---
+<br>
 
-| 지표 | 성과 |
-|------|------|
-| **코드 라인 수** | ~1,000+ 라인의 C# |
-| **개발 시간** | 빠른 MVP 반복 개발 |
-| **아키텍처 패턴** | 4개 이상의 디자인 패턴 구현 |
-| **AI 알고리즘** | 3가지 다른 전략 포팅 |
-| **Unity 통합** | UI/오디오가 포함된 완전한 3D 게임 |
+## 🔗 관련 링크
 
-## 🎯 학습 성과
-
-### 증명된 기술 역량
-- **C# 숙련도**: 복잡한 알고리즘 구현 및 OOP 원칙 적용
-- **Unity 숙달**: 3D 게임 개발, 물리, UI, 오디오 시스템
-- **소프트웨어 아키텍처**: 클린 코드 원칙과 디자인 패턴
-- **빠른 학습**: C++에서 Unity/C# 생태계로의 신속한 적응
-
-### 포트폴리오 가치
-- **다양성**: 여러 프로그래밍 언어와 프레임워크에서 작업할 수 있는 능력
-- **문제 해결**: 복잡한 알고리즘 구현 및 통합
-- **사용자 경험**: 컨셉부터 완성된 제품까지 완전한 게임 개발
-- **전문 개발**: 업계 표준 도구 및 관례 준수
-
-## 🔧 기술 사양
-
-- **엔진**: Unity 2022.3 LTS
-- **언어**: C# 11.0
-- **아키텍처**: 관심사의 명확한 분리가 있는 컴포넌트 기반
-- **패턴**: Factory, Singleton, Strategy, Template Method
-- **오디오**: 사운드 이펙트가 포함된 Unity AudioSource
-- **물리**: Rigidbody 기반 디스크 움직임
-- **UI**: TextMeshPro 통합 Unity UI
-
-## 🚀 향후 개선 사항
-
-- [ ] 멀티플레이어 지원 (로컬/온라인)
-- [ ] 설정 가능한 매개변수를 가진 고급 AI 난이도
-- [ ] 여러 게임이 있는 토너먼트 모드
-- [ ] 통계 추적 및 분석
-- [ ] 커스텀 보드 테마 및 시각 효과
-
-## Check하면 좋을 포트폴리오
-
-**GitHub**: [ahfmrptEkd](https://github.com/ahfmrptEkd)  
-**원본 C++ 프로젝트**: [Game AI Search Algorithms](https://github.com/ahfmrptEkd/game_ai_search_algorithms)
+* **원본 C++ 프로젝트**: [Game AI Search Algorithms](https://github.com/ahfmrptEkd/game_ai_search_algorithms)
+* **본 프로젝트 저장소**: [https://github.com/ahfmrptEkd/connect4wai](https://github.com/ahfmrptEkd/connect4wai)
 
 ---
 
-## 📝 프로젝트 의의
+## 📄 라이선스
 
-이 프로젝트는 단순한 게임 구현 이상의 의미를 가집니다. 현대 소프트웨어 개발에 필수적인 **빠른 학습 능력**과 **기술 적응 스킬**을 보여줍니다. 복잡한 알고리즘을 C++에서 Unity/C#로 성공적으로 포팅함으로써 다음 역량을 증명했습니다:
-
-- **시간 제약 하에서 새로운 기술을 빠르게 습득**
-- **여러 시스템(3D 그래픽, 물리, AI, 오디오, UI)을 일관성 있게 통합**
-- **사용자 경험에 주의를 기울인 완성도 높은 제품 제공**
-- **다양한 플랫폼과 언어에 걸쳐 소프트웨어 엔지니어링 원칙 적용**
-
----
+이 프로젝트는 MIT 라이선스에 따라 라이선스가 부여됩니다. 자세한 내용은 [LICENSE](LICENSE) 파일을 참조하세요.
